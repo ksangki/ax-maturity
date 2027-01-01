@@ -11,7 +11,7 @@
 ## 읽기
 
 - **웹 버전**: [GitHub Pages에서 읽기](https://ksangki.github.io/ax-maturity/)
-- **EPUB**: [`나는-이-게임을-안다-v1.0.3.epub`](나는-이-게임을-안다-v1.0.3.epub) 다운로드
+- **EPUB**: [`나는-이-게임을-안다-v1.0.4.epub`](나는-이-게임을-안다-v1.0.4.epub) 다운로드
 - **발표 자료**: [1시간 발표용 슬라이드 30장](https://ksangki.github.io/ax-maturity/presentation/)
 - **오프닝 영상**: [60초 모션그래픽](https://ksangki.github.io/ax-maturity/media/opening.mp4) · 웹 버전 첫 화면에도 실려 있다
 
@@ -123,3 +123,6 @@ Pull Request와 `main` 푸시에서도 같은 검증이 자동 실행된다.
 - v1.0.1: 문체 점검, AI 문체 패턴 109곳 정리, 내용·수치 변경 없음 (2026-11-01)
 
 이 책의 모든 서술은 특정 조직을 식별할 수 없도록 일반화되었다. 인용한 외부 자료는 각 장의 각주에 출처를 밝혔다.
+
+
+v1.0.4 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-maturity/epub/%EB%82%98%EB%8A%94-%EC%9D%B4-%EA%B2%8C%EC%9E%84%EC%9D%84-%EC%95%88%EB%8B%A4-v1.0.4.epub)
